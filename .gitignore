@@ -1,0 +1,23 @@
+# Dados pessoais e contexto local do agente
+
+agent/knowledge/user-profile.md agent/knowledge/lab-environment.md \*.local.md
+
+# Segredos, credenciais e certificados
+
+.env .env.\* !.env.example \*.pem \*.key \*.crt \*.p12 \*.pfx \*.ovpn secrets/
+
+# Artefatos sensíveis de análise, logs e laboratórios
+
+\*.pcap \*.pcapng \*.evtx \*.log \*.dump evidence/ loot/ scans/ reports/private/
+
+# Python
+
+**pycache**/ \*.py\[cod\] .venv/ venv/
+
+# Node.js
+
+node_modules/ npm-debug.log\*
+
+# Editores e sistema operacional
+
+.vscode/ .idea/ .DS_Store Thumbs.db \*.swp \*\~
